@@ -20,8 +20,10 @@
 5. **Chống trùng tên:** các mẫu cùng màu sắc phải đặt tên phân biệt khác
    nhau (khác hoa/hoạ tiết, khác tính từ màu, khác Tagline). Mỗi tên đã dùng
    được ghi vào `ten-da-dung.md` và kiểm tra trước khi chốt.
-6. **Lưu kết quả** vào `ket-qua/<Mã>.txt` (mỗi mã 1 file) để người dùng
-   copy vào WordPress.
+6. **Xuất kết quả trực tiếp trong chat** (người dùng copy vào WordPress).
+   KHÔNG ghi nội dung mẫu ra file trong workspace — quá dài. Workspace chỉ
+   giữ: `Mau.txt` (mẫu gốc), `DANH_MUC_MAU.md`, `QUY_TRINH.md`,
+   `ten-da-dung.md` (chỉ 1 dòng/mẫu: mã + tên + tagline + màu).
 
 ## Mẫu tham chiếu đã đối chiếu với ảnh
 
