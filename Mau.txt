@@ -1,0 +1,39 @@
+Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543
+Tagline: Quiet Bloom
+SKU: Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543
+URL:
+https://inthiepcuoihanoi.vn/bo-suu-tap/thiep-anh-kim/thiep-anh-kim-hoa-mau-don-kem-hd543-tn543
+
+Tiêu đề SEO
+Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543 New 2027-2028
+
+Thẻ mô tả
+text
+
+Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543 là mẫu thiệp cưới túi kèm ruột nền kem, trang trí hoa mẫu đơn và lá cây vàng gold vẽ nét thanh thoát. Thiết kế có monogram chữ cái, dòng Save the Date và phong cách Châu Âu tối giản, phù hợp với cặp đôi yêu thích vẻ đẹp thanh lịch, nhẹ nhàng. Chất liệu giấy ánh kim cao cấp định lượng 200–230gsm dày dặn, sắc nét, dễ dàng in ảnh cưới, in sơ đồ, in mặt ngoài và đính nơ trong bộ sưu tập thiệp cưới 2027–2028.
+
+Mô tả ngắn và những lưu ý — HTML WordPress
+HTML
+
+<section style="background: #FDFBF7; border: 1px solid #EADBC8; border-radius: 10px; padding: clamp(16px, 4vw, 24px); line-height: 1.75; color: #333333; font-size: 15px; font-family: 'Be Vietnam Pro', Inter, system-ui, sans-serif;">
+
+<p style="margin: 0 0 14px;"><strong style="color: #8C6239; font-size: 16px;">Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543</strong> (thiệp ánh kim hoa mẫu đơn) là mẫu thiệp túi kèm ruột nền kem, trang trí hoa mẫu đơn và lá cây vàng gold vẽ nét. Giấy ánh kim cao cấp 200–230gsm dày dặn, sắc nét; phù hợp in ảnh, in sơ đồ và đính nơ cho đám cưới phong cách thanh lịch, nhẹ nhàng.</p>
+
+<div style="border-top: 1px dashed #E2D1BC; margin-top: 16px; padding-top: 14px;">
+
+<h3 style="margin: 0 0 10px; color: #8C6239; font-size: 16px;">Những lưu ý khi đặt thiệp ánh kim hoa mẫu đơn</h3>
+
+<p style="margin: 0 0 10px;">Với số lượng dưới 100 thiệp ánh kim hoa mẫu đơn, giá mặc định sẽ là <strong style="color: #B45309;">320k</strong>.</p>
+
+<p style="margin: 0 0 8px;">Quý khách có thể đặt thêm các dịch vụ đi kèm:</p>
+
+<ul style="margin: 0; padding-left: 20px;">
+<li style="margin-bottom: 4px;">In ảnh: <strong style="color: #B45309;">1000đ/1c</strong></li>
+<li style="margin-bottom: 4px;">In sơ đồ: <strong style="color: #B45309;">300đ/1c</strong></li>
+<li style="margin-bottom: 4px;">In mặt ngoài: <strong style="color: #B45309;">300đ/1c</strong></li>
+<li style="margin-bottom: 0;">Phong bì nếu có: <strong style="color: #B45309;">1000đ/1c</strong></li>
+</ul>
+
+</div>
+
+</section>

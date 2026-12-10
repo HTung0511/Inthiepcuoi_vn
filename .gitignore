@@ -1,0 +1,3 @@
+# Ảnh giải nén từ zip — giải nén lại khi cần bằng tools/tim_anh.py --extract
+_work/
+__pycache__/
