@@ -65,5 +65,9 @@ Template chuẩn: xem `Mau_Gap3.txt`.
 3. Điền: tên sản phẩm + SKU + Tagline + URL + SEO title + thẻ mô tả + HTML
    mô tả ngắn theo đúng bộ (A hoặc B).
 4. **Chỉ đổi tên mẫu và mô tả sản phẩm** — không đổi cấu trúc/style.
+   - **LUẬT RANK MATH: mỗi đoạn văn ≤ 120 từ.** Đoạn giới thiệu dài phải tách
+     thành 2–3 `<p>` riêng (mỗi `<p>` một ý), mục tiêu 60–90 từ/đoạn.
+     Tự kiểm bằng `python3 tools/kiem_tra_doan.py <file.html>` (hoặc `-` để
+     đọc stdin) trước khi xuất ra chat.
 5. Xuất trực tiếp ra chat (không ghi file kết quả).
 6. Ghi 1 dòng vào `ten-da-dung.md`; các mẫu cùng màu phải khác tên + tagline.
