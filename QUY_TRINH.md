@@ -53,6 +53,10 @@ Template chuẩn: xem `Mau_Gap3.txt`.
 - Giọng mô tả: "mẫu thiệp cưới giá rẻ với tone màu …, kết hợp cùng họa tiết …",
   "có thể in thêm tên dâu rể ở mặt ngoài", "bộ sưu tập cưới 2027–2028 của
   In Thiệp Cưới Hà Nội".
+- Đặt tên theo `TU_VUNG_DAT_TEN.md`: gọi đúng loài hoa/hoạ tiết + màu theo
+  ngôn ngữ thiết kế (Trắng Ngà, Vàng Champagne, Xanh Sage, Đỏ Đô, Hồng Phấn…),
+  công thức `Thiệp Gập 3 <Tên/hoa> <Tone màu> <MÃ>`. Dùng kho 40 tên dự phòng
+  trong file đó, gạch tên đã dùng.
 - URL: xác nhận slug thư mục (`thiep-gap-3`).
 
 ### Quy trình chung cho cả hai bộ
