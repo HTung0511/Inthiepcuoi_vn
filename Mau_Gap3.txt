@@ -13,8 +13,10 @@ KHÁC BIỆT so với mẫu Ánh Kim (Mau.txt):
 CÁC CHỖ CẦN THAY:
 [Tên mẫu thiệp]        -> tên đầy đủ + mã, VD: Thiệp Gập 3 Hoa Nhỏ Trắng Vàng ND06
 [Tên mẫu thiệp rút gọn] -> cụm ngắn trong ngoặc, VD: (thiệp gập 3 hoa nhỏ)
-LUẬT: mỗi <p> ≤ 120 từ — tách đoạn giới thiệu thành 2 <p> (mỗi đoạn 60–90 từ)
-     và chạy `python3 tools/kiem_tra_doan.py -` để kiểm trước khi xuất
+LUẬT: đoạn giới thiệu giữ là MỘT <p> duy nhất (không tách, tránh xấu bố cục)
+     nhưng phải ≤ 120 từ. Mục tiêu 100–118 từ. Nếu vượt, rút gọn câu chữ
+     (bỏ từ đệm, gộp ý), KHÔNG tách đoạn. Kiểm bằng:
+     `python3 tools/kiem_tra_doan.py -`
 Tone màu               -> màu đọc từ ảnh, VD: Trắng + Vàng nhạt
 họa tiết ...           -> hoạ tiết đọc từ ảnh
 (mẫu miêu tả)          -> ĐOẠN <p> RIÊNG (60–90 từ), không nhét vào đoạn 1
@@ -25,10 +27,8 @@ TEMPLATE (giữ nguyên toàn bộ style, chỉ thay nội dung trong [ ]):
 
 <div style="background: #f4f8fc; border: 1px solid #c9dcf0; border-radius: 10px; padding: 20px 24px; line-height: 1.75; color: #334155; font-size: 15px;">
 
-<!-- ĐOẠN GIỚI THIỆU SẢN PHẨM — MỖI <p> TỐI ĐA 120 TỪ (Rank Math) -->
-<p style="margin-bottom: 12px;"><strong style="color: #0f4c81; font-size: 16px;">[Tên mẫu thiệp]</strong> [(Tên mẫu thiệp rút gọn)] là mẫu thiệp cưới giá rẻ với tone màu <strong style="color: #0f4c81;">[Tone màu]</strong> kết hợp cùng họa tiết [hoạ tiết] thanh lịch. Tấm thiệp có thể <strong>in thêm tên dâu rể ở mặt ngoài</strong> tạo dấu ấn riêng biệt, và là một trong những mẫu thiệp được ưa chuộng nhất trong bộ sưu tập cưới <strong style="color: #0f4c81;">2027–2028</strong> của In Thiệp Cưới Hà Nội.</p>
-
-<p style="margin-bottom: 12px;">[Đoạn mô tả riêng: cấu trúc gập 3, hoa/hoạ tiết ở từng cánh, chữ in trên thiệp, monogram, cảm giác tổng thể — 60–90 từ, KHÔNG quá 120 từ]</p>
+<!-- ĐOẠN GIỚI THIỆU — MỘT <p> DUY NHẤT, TỐI ĐA 120 TỪ (Rank Math) -->
+<p style="margin-bottom: 16px;"><strong style="color: #0f4c81; font-size: 16px;">[Tên mẫu thiệp]</strong> [(Tên mẫu thiệp rút gọn)] là mẫu thiệp cưới giá rẻ với tone màu <strong style="color: #0f4c81;">[Tone màu]</strong> kết hợp họa tiết [hoạ tiết] thanh lịch. [Mô tả cấu trúc gập 3 + hoa ở từng cánh + chữ in trên thiệp + monogram — 25–40 từ]. Có thể <strong>in thêm tên dâu rể ở mặt ngoài</strong> tạo dấu ấn riêng, và đây là mẫu được ưa chuộng nhất trong bộ sưu tập cưới <strong style="color: #0f4c81;">2027–2028</strong> của In Thiệp Cưới Hà Nội.</p>
 
 <!-- BOX LƯU Ý & BẢNG GIÁ DỊCH VỤ ĐI KÈM -->
 <div style="background: #ffffff; border-left: 3.5px solid #1e5a96; padding: 14px 18px; margin: 16px 0; border-radius: 0 6px 6px 0; border-top: 1px solid #e2edf8; border-right: 1px solid #e2edf8; border-bottom: 1px solid #e2edf8;">
