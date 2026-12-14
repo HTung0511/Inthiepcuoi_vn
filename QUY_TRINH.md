@@ -4,7 +4,7 @@
 2. **Tìm ảnh đúng mã** trong `Thiệp_cưới_inthiepcuoihanoi.vn_2027.zip`
    (Thiệp Ánh Kim hoặc Thiệp Gập 3) bằng `tools/tim_anh.py <mã>`.
 3. **Xem ảnh thật** — kiểm tra: màu nền/chủ đạo, hoa/lá/hoạ tiết, chữ
-   (monogram, Save the Date, Thank You…), kiểu thiệp (túi kèm ruột / gập 3),
+   (monogram, Save the Date, Thank You…), kiểu thiệp (gập 3 phủ lớp ánh kim),
    phong cách (Châu Âu tối giản, vintage, hiện đại…).
 4. **Điền vào `Mau.txt` — chỉ đổi tên mẫu + mô tả sản phẩm**, giữ nguyên
    cấu trúc, thứ tự mục, HTML và các dòng giá/dịch vụ đi kèm:
@@ -28,7 +28,7 @@
 ## Mẫu tham chiếu đã đối chiếu với ảnh
 
 - `HD543 TN543` — nền kem, hoa mẫu đơn + lá vàng gold vẽ nét, monogram
-  H&N, Save the Date, túi kèm ruột, Châu Âu tối giản → tên mẫu trong
+  H&N, Save the Date, gập 3 phủ lớp ánh kim, Châu Âu tối giản → tên mẫu trong
   `Mau.txt`: *Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543*, Tagline *Quiet Bloom*.
   Mô tả trong `Mau.txt` khớp ảnh thật.
 

@@ -10,14 +10,14 @@ Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543 New 2027-2028
 Thẻ mô tả
 text
 
-Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543 là mẫu thiệp cưới túi kèm ruột nền kem, trang trí hoa mẫu đơn và lá cây vàng gold vẽ nét thanh thoát. Thiết kế có monogram chữ cái, dòng Save the Date và phong cách Châu Âu tối giản, phù hợp với cặp đôi yêu thích vẻ đẹp thanh lịch, nhẹ nhàng. Chất liệu giấy ánh kim cao cấp định lượng 200–230gsm dày dặn, sắc nét, dễ dàng in ảnh cưới, in sơ đồ, in mặt ngoài và đính nơ trong bộ sưu tập thiệp cưới 2027–2028.
+Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543 là mẫu thiệp cưới gập 3 được phủ lớp ánh kim, nền kem, trang trí hoa mẫu đơn và lá cây vàng gold vẽ nét thanh thoát. Thiết kế có monogram chữ cái, dòng Save the Date và phong cách Châu Âu tối giản, phù hợp với cặp đôi yêu thích vẻ đẹp thanh lịch, nhẹ nhàng. Chất liệu giấy ánh kim cao cấp định lượng 200–230gsm dày dặn, sắc nét, dễ dàng in ảnh cưới, in sơ đồ, in mặt ngoài và đính nơ trong bộ sưu tập thiệp cưới 2027–2028.
 
 Mô tả ngắn và những lưu ý — HTML WordPress
 HTML
 
 <section style="background: #FDFBF7; border: 1px solid #EADBC8; border-radius: 10px; padding: clamp(16px, 4vw, 24px); line-height: 1.75; color: #333333; font-size: 15px; font-family: 'Be Vietnam Pro', Inter, system-ui, sans-serif;">
 
-<p style="margin: 0 0 14px;"><strong style="color: #8C6239; font-size: 16px;">Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543</strong> (thiệp ánh kim hoa mẫu đơn) là mẫu thiệp túi kèm ruột nền kem, trang trí hoa mẫu đơn và lá cây vàng gold vẽ nét. Giấy ánh kim cao cấp 200–230gsm dày dặn, sắc nét; phù hợp in ảnh, in sơ đồ và đính nơ cho đám cưới phong cách thanh lịch, nhẹ nhàng.</p>
+<p style="margin: 0 0 14px;"><strong style="color: #8C6239; font-size: 16px;">Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543</strong> (thiệp ánh kim hoa mẫu đơn) là mẫu thiệp gập 3 được phủ lớp ánh kim nền kem, trang trí hoa mẫu đơn và lá cây vàng gold vẽ nét. Giấy ánh kim cao cấp 200–230gsm dày dặn, sắc nét; phù hợp in ảnh, in sơ đồ và đính nơ cho đám cưới phong cách thanh lịch, nhẹ nhàng.</p>
 
 <div style="border-top: 1px dashed #E2D1BC; margin-top: 16px; padding-top: 14px;">
 
