@@ -70,5 +70,13 @@ Template chuẩn: xem `Mau_Gap3.txt`.
      100–118 từ; nếu vượt thì rút gọn câu chữ, gộp ý, bỏ từ đệm.
      Tự kiểm bằng `python3 tools/kiem_tra_doan.py <file.html>` (hoặc `-` để
      đọc stdin) trước khi xuất ra chat.
-5. Xuất trực tiếp ra chat (không ghi file kết quả).
+5. **Xuất trực tiếp ra chat (không ghi file kết quả) — ĐÚNG 4 PHẦN, mỗi phần
+   một khối text riêng để người dùng copy:**
+   1. **Tên mẫu thiệp** — `Thiệp Gập 3 <Tên/hoa> <Tone màu> <MÃ>`
+   2. **Tiêu đề SEO** — `<Tên mẫu> <MÃ> HOT New 2027-2028>` (có chữ HOT)
+   3. **Thẻ mô tả** — 1 đoạn text, ~100–110 từ
+   4. **Mô tả ngắn và những lưu ý — HTML WordPress** — đúng template bộ
+      (xanh `#f4f8fc` cho Gập 3, kem `#FDFBF7` cho Ánh Kim), đoạn giới thiệu
+      **1 `<p>` duy nhất ≤ 120 từ**.
+   KHÔNG xuất SKU / Tagline / URL nữa (trừ khi người dùng yêu cầu lại).
 6. Ghi 1 dòng vào `ten-da-dung.md`; các mẫu cùng màu phải khác tên + tagline.

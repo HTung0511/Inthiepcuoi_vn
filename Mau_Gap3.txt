@@ -50,9 +50,10 @@ TEMPLATE (giữ nguyên toàn bộ style, chỉ thay nội dung trong [ ]):
 </div>
 
 ---------------------------------------------------------------------
-PHẦN CÒN LẠI CỦA MẪU (giống mẫu Ánh Kim, chỉ đổi nội dung):
-- Tên sản phẩm (dòng 1) / SKU
-- Tagline
-- URL + Tiêu đề SEO (New 2027-2028)
-- Thẻ mô tả (text) — viết lại theo ảnh, KHÔNG nhắc ánh kim
-- Mô tả ngắn — HTML theo template trên
+ĐẦU RA CUỐI CÙNG — CHỈ 4 PHẦN, mỗi phần 1 khối text riêng:
+1. Tên mẫu thiệp         -> Thiệp Gập 3 <Tên/hoa> <Tone màu> <MÃ>
+2. Tiêu đề SEO           -> <Tên mẫu> <MÃ> HOT New 2027-2028
+3. Thẻ mô tả             -> 1 đoạn text ~100-110 từ, không nhắc ánh kim
+4. Mô tả ngắn + lưu ý    -> HTML theo template trên
+
+KHÔNG xuất SKU / Tagline / URL nữa.
