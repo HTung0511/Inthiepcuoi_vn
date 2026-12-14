@@ -60,7 +60,7 @@ Ví dụ: `Thiệp Gập 3 Hoa Nhí Trắng Ngà ND06`
 14. Hoa Đào Hồng Phấn — *Blush Peach*
 15. Hoa Mẫu Đơn Hồng Đào — *Peach Peony*
 16. Cẩm Tú Cầu Hồng Phấn — *Blush Hydrangea*
-17. Hoa Hồng Trà Hồng Đào — *Tea Rose Blush*
+17. ~~Hoa Hồng Trà Hồng Đào — *Tea Rose Blush*~~ → đã dùng cho HM103 (đặt là *Hoa Hồng Trà Hồng Phấn* / *Blush Romance*)
 18. Lồng Đèn Hồng Đào — *Lantern Blush*
 19. Hoa Anh Đào Hồng Phấn — *Sakura Blush*
 20. Thanh Tú Hồng Nhạt — *Delicate Pink*

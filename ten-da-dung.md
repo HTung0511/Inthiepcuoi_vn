@@ -30,3 +30,4 @@
 
 | Mã | Tên mẫu đã chốt | Tagline | Màu chủ đạo trong ảnh |
 |---|---|---|---|
+| HM103 | Thiệp Gập 3 Hoa Hồng Trà Hồng Phấn HM103 | Blush Romance | Trắng + Hồng Phấn |
