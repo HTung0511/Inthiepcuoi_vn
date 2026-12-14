@@ -32,10 +32,34 @@
   `Mau.txt`: *Thiệp Ánh Kim Hoa Mẫu Đơn Kem HD543 TN543*, Tagline *Quiet Bloom*.
   Mô tả trong `Mau.txt` khớp ảnh thật.
 
-## Lưu ý cần xác nhận khi làm mẫu Gập 3 đầu tiên
+## Hai bộ mẫu — dùng đúng bộ theo mã
 
-- `Mau.txt` hiện là mẫu **Thiệp Ánh Kim** (giá <100 thiệp: 320k; in ảnh
-  1000đ/1c, in sơ đồ 300đ/1c, in mặt ngoài 300đ/1c, phong bì 1000đ/1c).
-  Với Thiệp Gập 3, cấu trúc thiệp và giá có thể khác — khi nhận mã Gập 3
-  đầu tiên sẽ hỏi lại giá/cấu trúc trước khi chốt, trừ khi người dùng bảo
-  giữ nguyên như mẫu.
+### A. Thiệp Ánh Kim (`Mau.txt`)
+- Giá <100 thiệp: **320k**; in ảnh 1000đ, in sơ đồ 300đ, in mặt ngoài 300đ,
+  phong bì 1000đ.
+- HTML khung nền kem `#FDFBF7`, viền `#EADBC8`, chữ `#333333`, tiêu đề `#8C6239`.
+- Mô tả phải có: "gập 3 được phủ lớp ánh kim" + "giấy ánh kim cao cấp 200–230gsm".
+- URL: `/bo-suu-tap/thiep-anh-kim/...`
+
+### B. Thiệp Gập 3 tầm trung 2027–2028 (40 mẫu, KHÔNG ÁNH KIM)
+Template chuẩn: xem `Mau_Gap3.txt`.
+- **Không được nhắc "ánh kim"**, không nhắc 200–230gsm.
+- Giá trọn gói <100 thiệp: **300.000đ**; in ảnh cưới 1.000đ/chiếc, in sơ đồ
+  chỉ đường 300đ/chiếc, in thông tin mặt ngoài 300đ/chiếc, phong bì đồng bộ
+  1.000đ/chiếc.
+- HTML khung nền xanh `#f4f8fc`, viền `#c9dcf0`, chữ `#334155`, tiêu đề
+  `#0f4c81`, box lưu ý viền trái `#1e5a96`, kết bằng câu cam kết chỉnh sửa
+  miễn phí.
+- Giọng mô tả: "mẫu thiệp cưới giá rẻ với tone màu …, kết hợp cùng họa tiết …",
+  "có thể in thêm tên dâu rể ở mặt ngoài", "bộ sưu tập cưới 2027–2028 của
+  In Thiệp Cưới Hà Nội".
+- URL: xác nhận slug thư mục (`thiep-gap-3`).
+
+### Quy trình chung cho cả hai bộ
+1. Nhận mã → `python3 tools/tim_anh.py <mã> --extract`.
+2. Xem ảnh: màu nền/chủ đạo, hoa/hoạ tiết, chữ, kiểu gập, phong cách.
+3. Điền: tên sản phẩm + SKU + Tagline + URL + SEO title + thẻ mô tả + HTML
+   mô tả ngắn theo đúng bộ (A hoặc B).
+4. **Chỉ đổi tên mẫu và mô tả sản phẩm** — không đổi cấu trúc/style.
+5. Xuất trực tiếp ra chat (không ghi file kết quả).
+6. Ghi 1 dòng vào `ten-da-dung.md`; các mẫu cùng màu phải khác tên + tagline.

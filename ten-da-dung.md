@@ -25,3 +25,8 @@
 | HD548 TN548 | Thiệp Ánh Kim Vòm Hoa Cẩm Tú Cầu Hồng HD548 TN548 | Rose Arch | Hồng phấn |
 | HD547 TN547 | Thiệp Ánh Kim Áo Dài Hoa Sen Đỏ HD547 TN547 | Lotus Season | Đỏ |
 | HD705 TN705 | Thiệp Ánh Kim Lịch Cưới Cẩm Tú Cầu Xanh HD705 TN705 | Blue Calendar | Xanh dương nhạt |
+
+## Thiệp Gập 3 tầm trung (không ánh kim)
+
+| Mã | Tên mẫu đã chốt | Tagline | Màu chủ đạo trong ảnh |
+|---|---|---|---|

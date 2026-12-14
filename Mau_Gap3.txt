@@ -1,0 +1,54 @@
+MẪU HTML CHUẨN — THIỆP GẬP 3 TẦM TRUNG 2027-2028 (40 mẫu, KHÔNG ÁNH KIM)
+=====================================================================
+
+KHÁC BIỆT so với mẫu Ánh Kim (Mau.txt):
+- KHÔNG dùng chữ "ánh kim", KHÔNG nhắc "giấy ánh kim 200–230gsm".
+- Giá trọn gói < 100 thiệp: 300.000đ (không phải 320k).
+- Khung HTML màu xanh: nền #f4f8fc, viền #c9dcf0, chữ #334155, tiêu đề #0f4c81,
+  box lưu ý nền trắng viền trái #1e5a96, giá #1e5a96.
+- Có câu kết cam kết chỉnh sửa miễn phí.
+- Giọng: "thiệp cưới giá rẻ", "tone màu ... kết hợp cùng họa tiết ...",
+  "in thêm tên dâu rể ở mặt ngoài", "bộ sưu tập cưới 2027–2028 của In Thiệp Cưới Hà Nội".
+
+CÁC CHỖ CẦN THAY:
+[Tên mẫu thiệp]        -> tên đầy đủ + mã, VD: Thiệp Gập 3 Hoa Nhỏ Trắng Vàng ND06
+[Tên mẫu thiệp rút gọn] -> cụm ngắn trong ngoặc, VD: (thiệp gập 3 hoa nhỏ)
+Tone màu               -> màu đọc từ ảnh, VD: Trắng + Vàng nhạt
+họa tiết ...           -> hoạ tiết đọc từ ảnh
+(mẫu miêu tả)          -> đoạn mô tả riêng của mẫu, viết lại theo ảnh
+(các chỗ "thiệp (tên mẫu thiệp)") -> tên rút gọn cho câu tự nhiên
+
+---------------------------------------------------------------------
+TEMPLATE (giữ nguyên toàn bộ style, chỉ thay nội dung trong [ ]):
+
+<div style="background: #f4f8fc; border: 1px solid #c9dcf0; border-radius: 10px; padding: 20px 24px; line-height: 1.75; color: #334155; font-size: 15px;">
+
+<!-- ĐOẠN GIỚI THIỆU SẢN PHẨM -->
+<p style="margin-bottom: 12px;"><strong style="color: #0f4c81; font-size: 16px;">[Tên mẫu thiệp]</strong> [(Tên mẫu thiệp rút gọn)] là mẫu thiệp cưới giá rẻ với tone màu <strong style="color: #0f4c81;">Trắng + Vàng nhạt</strong> kết hợp cùng họa tiết hoa nhỏ thanh lịch. Tấm thiệp có thể <strong>in thêm tên dâu rể ở mặt ngoài</strong> tạo dấu ấn riêng biệt, và là một trong những mẫu thiệp được ưa chuộng nhất trong bộ sưu tập cưới <strong style="color: #0f4c81;">2027–2028</strong> của In Thiệp Cưới Hà Nội. (mẫu miêu tả)</p>
+
+<!-- BOX LƯU Ý & BẢNG GIÁ DỊCH VỤ ĐI KÈM -->
+<div style="background: #ffffff; border-left: 3.5px solid #1e5a96; padding: 14px 18px; margin: 16px 0; border-radius: 0 6px 6px 0; border-top: 1px solid #e2edf8; border-right: 1px solid #e2edf8; border-bottom: 1px solid #e2edf8;">
+<p style="margin: 0 0 8px 0; font-weight: bold; color: #0f4c81; font-size: 15px;">📌 Lưu ý khi đặt in [Tên mẫu thiệp]:</p>
+<p style="margin: 0 0 12px 0; font-size: 14.5px;">• Với số lượng dưới 100 thiệp (tên mẫu thiệp), giá in mặc định trọn gói là <strong style="color: #1e5a96;">300.000đ</strong>.</p>
+<p style="margin: 0 0 8px 0; font-weight: bold; color: #0f4c81; font-size: 15px;">✨ Bảng giá các dịch vụ tùy chọn đi kèm:</p>
+
+<ul style="margin: 0; padding-left: 20px; line-height: 1.8; font-size: 14.5px;">
+ 	<li>In ảnh cưới dâu rể: <strong style="color: #1e5a96;">1.000đ / chiếc</strong></li>
+ 	<li>In sơ đồ chỉ đường: <strong style="color: #1e5a96;">300đ / chiếc</strong></li>
+ 	<li>In thông tin mặt ngoài: <strong style="color: #1e5a96;">300đ / chiếc</strong></li>
+ 	<li>Phong bì đồng bộ (nếu có): <strong style="color: #1e5a96;">1.000đ / chiếc</strong></li>
+</ul>
+</div>
+
+<!-- LỜI KẾT / CAM KẾT -->
+<p style="margin-bottom: 0; padding-top: 10px; border-top: 1px dashed #bdd7ee; font-size: 14px;"><em>* Xưởng hỗ trợ lên mẫu thiết kế và chỉnh sửa market miễn phí đến khi quý khách hoàn toàn ưng ý trước khi in ấn.</em></p>
+
+</div>
+
+---------------------------------------------------------------------
+PHẦN CÒN LẠI CỦA MẪU (giống mẫu Ánh Kim, chỉ đổi nội dung):
+- Tên sản phẩm (dòng 1) / SKU
+- Tagline
+- URL + Tiêu đề SEO (New 2027-2028)
+- Thẻ mô tả (text) — viết lại theo ảnh, KHÔNG nhắc ánh kim
+- Mô tả ngắn — HTML theo template trên
